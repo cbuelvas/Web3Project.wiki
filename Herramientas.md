@@ -7,3 +7,5 @@ Se usan distintas herramientas para este proyecto, **PHP 5.5.9+, MySQL, Apache, 
 
 Con esto ya nuestro sistema cuenta con lo necesario para el desarrollo y despliegue del proyecto.
 Solo falta la instalación del framework Laravel 5, que se explicará en otro apartado.
+
+El **IDE** que se usará en este proyecto es **PhpStorm** de *JetBrains*.
